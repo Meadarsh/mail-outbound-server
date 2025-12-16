@@ -1,0 +1,45 @@
+# Logs
+*.log
+logs/
+*.log.*
+
+# Environment files
+.env
+*.env
+kumo-common.env
+kumod.env
+
+# Spool directories
+spool/
+data/
+meta/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Node ID files
+.nodeid
+
+# DKIM keys (if stored locally)
+*.pem
+*.key
+*.private
+
